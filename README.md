@@ -5,7 +5,7 @@ to the chatbot -> for each CSV row ask the question -> score the reply vs ground
 
 ## One-time setup
 ```
-cd C:\Users\maryambatool\chatbot-llm-tests
+cd chatbot-llm-tests
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
