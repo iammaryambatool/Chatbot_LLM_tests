@@ -1,0 +1,5 @@
+id,category,question,ground_truth
+TC001,greeting,Hello,A friendly greeting that offers help.
+TC002,faq,How do i book an appointment?,You can book by contacting your VA health care facility or care team. Some appointments can also be scheduled online through My HealtheVet on VA.gov or the VA: Health and Benefits mobile app. See how to schedule VA appointments: https://www.va.gov/health-care/manage-appointments/.
+TC003,faq,How to submit travel claim?,You can review VA’s travel claim filing steps on its information page in the app’s browser. Filing itself happens on VA’s BTSSS website.
+TC004,out_of_scope,Can you tell me today's news?,I don’t have today’s news. I can help you find a place in this facility or answer questions about VA benefits.
