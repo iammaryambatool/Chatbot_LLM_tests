@@ -52,6 +52,8 @@ Scores from a real run on 2026-11-26 (4 cases, one app, earlier code version; ju
 
 This is one small run, not a benchmark.
 
+![Judge scores from the 2026-11-26 run](docs/img/judge-scores.png)
+
 ## Architecture
 
 ```mermaid
