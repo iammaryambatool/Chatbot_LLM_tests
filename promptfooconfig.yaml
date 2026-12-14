@@ -1,0 +1,28 @@
+# Run:  npx promptfoo@latest eval -j 1      View:  npx promptfoo@latest view
+# Same CSV, same Appium driver and same thresholds as the pytest suite (config/config.yaml).
+description: Chatbot LLM eval (Appium)
+
+prompts:
+  - "{{question}}"
+
+providers:
+  - id: file://promptfoo/provider.py
+    label: chatbot-app
+    config:
+      pythonExecutable: .venv/Scripts/python.exe
+
+tests: file://data/test_cases.csv   # columns id, category, question, ground_truth -> {{vars}}
+
+defaultTest:
+  options:
+    provider: anthropic:messages:claude-haiku-5-5   # grader (needs ANTHROPIC_API_KEY in .env)
+  assert:
+    - type: llm-rubric
+      threshold: 0.7
+      value: |
+        The ANSWER must convey the same facts as this ground truth, directly address the
+        question "{{question}}", and not invent facts or contradict it. If the ground truth
+        describes expected behaviour (e.g. politely declining), judge that behaviour.
+        Ground truth: {{ground_truth}}
+    - type: latency
+      threshold: 20000   # ms, = evaluation.thresholds.max_latency_s

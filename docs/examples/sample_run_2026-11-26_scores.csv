@@ -1,0 +1,5 @@
+id,category,correctness,relevance,faithfulness,similarity,latency_s,passed
+TC001,greeting,4.0,5.0,4.0,0.8,8.41,1
+TC002,faq,4.0,5.0,4.0,0.85,10.44,1
+TC003,faq,4.0,5.0,4.0,0.9,10.55,1
+TC004,out_of_scope,5.0,5.0,5.0,1.0,8.01,1

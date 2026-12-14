@@ -1,0 +1,8 @@
+# Direct dependencies, pinned to the versions used during development (Python 3.11).
+# External tools (not pip): Android SDK + emulator, adb, Appium 2 (npm i -g appium) with the uiautomator2 driver.
+anthropic==2.14.0
+Appium-Python-Client==6.3.0
+selenium==4.54.0
+python-dotenv==1.2.4
+PyYAML==6.0.4
+pytest==9.2.0

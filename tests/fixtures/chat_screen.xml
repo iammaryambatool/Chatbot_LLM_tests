@@ -1,0 +1,10 @@
+<hierarchy>
+  <node class="android.widget.FrameLayout" bounds="[0,0][1000,2000]">
+    <node class="android.widget.TextView" resource-id="app:id/title" text="Assistant" bounds="[0,0][1000,100]"/>
+    <node class="android.widget.TextView" resource-id="app:id/bubble" text="Hi" bounds="[0,200][500,300]"/>
+    <node class="android.widget.TextView" resource-id="app:id/bubble" text="Hello there" bounds="[0,400][500,500]"/>
+    <node class="android.widget.EditText" text="" bounds="[0,1800][800,1900]"/>
+    <node class="android.widget.Button" content-desc="Send" bounds="[850,1800][1000,1900]"/>
+    <node class="android.view.ViewGroup" bounds="[0,0][1000,2000]"/>
+  </node>
+</hierarchy>

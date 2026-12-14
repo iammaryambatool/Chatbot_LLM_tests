@@ -1,0 +1,19 @@
+# secrets
+.env
+
+# environment / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# generated output
+reports/
+flows/debug/
+.promptfoo/
+
+# private / app-specific (never commit)
+data/local/
+config/capabilities.local.json
+flows/chatbot_flow.json
+docs/examples/private/
