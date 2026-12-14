@@ -17,3 +17,7 @@ data/local/
 config/capabilities.local.json
 flows/chatbot_flow.json
 docs/examples/private/
+
+# local-only helper and portfolio files (kept on disk, not in the repo)
+scripts/
+docs/portfolio/

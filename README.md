@@ -79,11 +79,7 @@ pip install -r requirements.txt
 pytest tests/unit                 # offline, ~1 second, no emulator or API key
 ```
 
-Current results: [docs/TEST_REPORT.md](docs/TEST_REPORT.md), generated from the pytest JUnit output:
-```bash
-pytest tests/unit --junitxml=reports/unit-junit.xml
-python scripts/make_test_report.py reports/unit-junit.xml docs/TEST_REPORT.md
-```
+Results of the last run: [docs/TEST_REPORT.md](docs/TEST_REPORT.md) (generated from pytest's JUnit output, not written by hand).
 
 ## Running the end-to-end evaluation
 
@@ -143,7 +139,7 @@ The unit tests cover threshold boundaries, judge JSON parsing (garbage, wrong ty
 
 ![Unit test run: 57 passed](docs/img/unit-tests.png)
 
-More captures to come from real runs; see [docs/portfolio/CAPTURE_CHECKLIST.md](docs/portfolio/CAPTURE_CHECKLIST.md).
+
 
 ## Future improvements
 
