@@ -137,7 +137,11 @@ The unit tests cover threshold boundaries, judge JSON parsing (garbage, wrong ty
 
 ## Screenshots and demo
 
-Screenshots will be added from real runs: see [docs/portfolio/CAPTURE_CHECKLIST.md](docs/portfolio/CAPTURE_CHECKLIST.md).
+**Offline unit suite (57 tests, 0.86 s):**
+
+![Unit test run: 57 passed](docs/img/unit-tests.png)
+
+More captures to come from real runs; see [docs/portfolio/CAPTURE_CHECKLIST.md](docs/portfolio/CAPTURE_CHECKLIST.md).
 
 ## Future improvements
 
